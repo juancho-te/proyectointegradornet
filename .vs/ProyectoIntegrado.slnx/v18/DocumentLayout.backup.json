@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\empresadejuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\empresadejuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\stock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\promociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\promociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|c:\\users\\juan\\source\\repos\\proyectointegrado\\clasesentidades\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB24CB86-6D34-0866-F31F-717C2EBEE07F}|ClasesEntidades\\ClasesEntidades.csproj|solutionrelative:clasesentidades\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Juego.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Juego.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Juego.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Juego.cs",
+              "RelativeToolTip": "ClasesEntidades\\Juego.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T13:33:19.201Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Producto.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Producto.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Producto.cs",
+              "RelativeToolTip": "ClasesEntidades\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:19:26.548Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Cliente.cs",
+              "RelativeToolTip": "ClasesEntidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:39:36.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Empleado.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Empleado.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Empleado.cs",
+              "RelativeToolTip": "ClasesEntidades\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:31:29.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Persona.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Persona.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Persona.cs",
+              "RelativeToolTip": "ClasesEntidades\\Persona.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T14:23:54.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Promociones.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Promociones.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Promociones.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Promociones.cs",
+              "RelativeToolTip": "ClasesEntidades\\Promociones.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:00:05.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Proveedor.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Proveedor.cs",
+              "RelativeToolTip": "ClasesEntidades\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:44:24.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpresaDeJuego.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\EmpresaDeJuego.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\EmpresaDeJuego.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\EmpresaDeJuego.cs",
+              "RelativeToolTip": "ClasesEntidades\\EmpresaDeJuego.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T21:52:46.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Venta.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Venta.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Venta.cs",
+              "RelativeToolTip": "ClasesEntidades\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T14:52:14.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Stock.cs",
+              "DocumentMoniker": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Stock.cs",
+              "RelativeDocumentMoniker": "ClasesEntidades\\Stock.cs",
+              "ToolTip": "C:\\Users\\juan\\source\\repos\\ProyectoIntegrado\\ClasesEntidades\\Stock.cs",
+              "RelativeToolTip": "ClasesEntidades\\Stock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T14:57:53.672Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
